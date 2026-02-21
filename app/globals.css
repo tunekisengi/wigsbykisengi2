@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Prata&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply antialiased;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream text-dark-gray;
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-8 py-3 bg-dark-gray text-cream font-sans font-semibold tracking-wider transition-all duration-300 hover:bg-rose-gold hover:text-dark-gray;
+  }
+
+  .btn-secondary {
+    @apply px-8 py-3 border-2 border-cream text-cream font-sans font-semibold tracking-wider transition-all duration-300 hover:bg-cream hover:text-dark-gray;
+  }
+
+  .heading-primary {
+    @apply font-serif text-5xl md:text-6xl lg:text-7xl font-bold;
+  }
+
+  .heading-secondary {
+    @apply font-serif text-3xl md:text-4xl font-bold;
+  }
+
+  .heading-tertiary {
+    @apply font-serif text-2xl md:text-3xl font-bold;
+  }
+
+  .section-subtitle {
+    @apply font-sans text-sm md:text-base uppercase tracking-widest font-semibold;
+  }
+
+  .card {
+    @apply bg-white rounded-lg shadow-lg transition-all duration-300 hover:shadow-xl;
+  }
+
+  .container-wide {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}
+
+/* Smooth page transitions */
+@keyframes pageIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+body {
+  animation: pageIn 0.5s ease-in-out;
+}
